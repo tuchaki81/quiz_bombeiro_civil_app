@@ -1,0 +1,1542 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Quais são os elementos do tetraedro do fogo?",
+    "alternativas": {
+      "A": "Calor, combustível, comburente e reação em cadeia",
+      "B": "Oxigênio, fumaça, chama e vapor",
+      "C": "Água, calor, gás e combustível",
+      "D": "Energia, pressão, oxigênio e fuligem"
+    },
+    "resposta": "A",
+    "explicacao": "O tetraedro do fogo é formado por calor, combustível, comburente e reação em cadeia.",
+    "categoria": "Combate a incêndio",
+    "nivel": "medio"
+  },
+  {
+    "id": 2,
+    "pergunta": "Qual método de extinção atua retirando o calor do processo de combustão?",
+    "alternativas": {
+      "A": "Abafamento",
+      "B": "Resfriamento",
+      "C": "Isolamento",
+      "D": "Quebra da reação em cadeia"
+    },
+    "resposta": "B",
+    "explicacao": "O resfriamento reduz a temperatura abaixo do ponto de ignição.",
+    "categoria": "Combate a incêndio",
+    "nivel": "facil"
+  },
+  {
+    "id": 3,
+    "pergunta": "O abafamento combate o incêndio principalmente pela retirada de qual elemento?",
+    "alternativas": {
+      "A": "Calor",
+      "B": "Combustível",
+      "C": "Comburente",
+      "D": "Fuligem"
+    },
+    "resposta": "C",
+    "explicacao": "O abafamento reduz ou elimina o oxigênio disponível para a combustão.",
+    "categoria": "Combate a incêndio",
+    "nivel": "facil"
+  },
+  {
+    "id": 4,
+    "pergunta": "O isolamento como método de extinção consiste em:",
+    "alternativas": {
+      "A": "Retirar ou afastar o combustível",
+      "B": "Aumentar a ventilação",
+      "C": "Aplicar oxigênio no ambiente",
+      "D": "Elevar a temperatura do material"
+    },
+    "resposta": "A",
+    "explicacao": "No isolamento, o combustível é removido ou separado da fonte de calor.",
+    "categoria": "Combate a incêndio",
+    "nivel": "medio"
+  },
+  {
+    "id": 5,
+    "pergunta": "Qual fenômeno pode ocorrer quando um ambiente fechado, superaquecido e pobre em oxigênio recebe entrada súbita de ar?",
+    "alternativas": {
+      "A": "Flashover",
+      "B": "Backdraft",
+      "C": "BLEVE",
+      "D": "Ebulição simples"
+    },
+    "resposta": "B",
+    "explicacao": "O backdraft ocorre com entrada repentina de oxigênio em ambiente com gases combustíveis acumulados.",
+    "categoria": "Combate a incêndio",
+    "nivel": "dificil"
+  },
+  {
+    "id": 6,
+    "pergunta": "O flashover é caracterizado por:",
+    "alternativas": {
+      "A": "Combustão simultânea generalizada dos materiais no ambiente",
+      "B": "Explosão de cilindro pressurizado",
+      "C": "Fogo apenas em materiais metálicos",
+      "D": "Extinção espontânea do incêndio"
+    },
+    "resposta": "A",
+    "explicacao": "No flashover, o calor acumulado causa ignição generalizada dos materiais combustíveis.",
+    "categoria": "Combate a incêndio",
+    "nivel": "dificil"
+  },
+  {
+    "id": 7,
+    "pergunta": "A pirólise é importante na dinâmica do incêndio porque:",
+    "alternativas": {
+      "A": "Transforma água em espuma",
+      "B": "Gera gases combustíveis pela decomposição térmica",
+      "C": "Elimina o comburente",
+      "D": "Reduz a temperatura ambiente"
+    },
+    "resposta": "B",
+    "explicacao": "A pirólise decompõe materiais pelo calor, liberando vapores inflamáveis.",
+    "categoria": "Combate a incêndio",
+    "nivel": "dificil"
+  },
+  {
+    "id": 8,
+    "pergunta": "Incêndios envolvendo papel, madeira e tecido pertencem à classe:",
+    "alternativas": {
+      "A": "Classe A",
+      "B": "Classe B",
+      "C": "Classe C",
+      "D": "Classe D"
+    },
+    "resposta": "A",
+    "explicacao": "Classe A envolve sólidos combustíveis que geralmente deixam resíduos.",
+    "categoria": "Combate a incêndio",
+    "nivel": "facil"
+  },
+  {
+    "id": 9,
+    "pergunta": "Incêndios envolvendo líquidos inflamáveis pertencem à classe:",
+    "alternativas": {
+      "A": "Classe A",
+      "B": "Classe B",
+      "C": "Classe C",
+      "D": "Classe K"
+    },
+    "resposta": "B",
+    "explicacao": "Classe B envolve líquidos inflamáveis e combustíveis.",
+    "categoria": "Combate a incêndio",
+    "nivel": "facil"
+  },
+  {
+    "id": 10,
+    "pergunta": "Incêndio em equipamento elétrico energizado é classificado como:",
+    "alternativas": {
+      "A": "Classe A",
+      "B": "Classe B",
+      "C": "Classe C",
+      "D": "Classe D"
+    },
+    "resposta": "C",
+    "explicacao": "Classe C envolve equipamentos elétricos energizados.",
+    "categoria": "Combate a incêndio",
+    "nivel": "facil"
+  },
+  {
+    "id": 11,
+    "pergunta": "O incêndio em metais combustíveis, como magnésio, é classificado como:",
+    "alternativas": {
+      "A": "Classe A",
+      "B": "Classe B",
+      "C": "Classe C",
+      "D": "Classe D"
+    },
+    "resposta": "D",
+    "explicacao": "Classe D envolve metais combustíveis.",
+    "categoria": "Combate a incêndio",
+    "nivel": "medio"
+  },
+  {
+    "id": 12,
+    "pergunta": "A fumaça em um incêndio estrutural deve ser considerada perigosa porque:",
+    "alternativas": {
+      "A": "É apenas vapor d’água quente",
+      "B": "Pode ser tóxica, inflamável e reduzir a visibilidade",
+      "C": "Não possui gases combustíveis",
+      "D": "Sempre indica fogo controlado"
+    },
+    "resposta": "B",
+    "explicacao": "A fumaça contém gases tóxicos e pode contribuir para propagação do incêndio.",
+    "categoria": "Combate a incêndio",
+    "nivel": "medio"
+  },
+  {
+    "id": 13,
+    "pergunta": "A condução é a transmissão de calor que ocorre principalmente:",
+    "alternativas": {
+      "A": "Pelo contato direto entre materiais",
+      "B": "Pelo deslocamento de massas de ar aquecido",
+      "C": "Por ondas eletromagnéticas",
+      "D": "Apenas em líquidos inflamáveis"
+    },
+    "resposta": "A",
+    "explicacao": "Na condução, o calor passa através do contato físico entre materiais.",
+    "categoria": "Combate a incêndio",
+    "nivel": "facil"
+  },
+  {
+    "id": 14,
+    "pergunta": "A convecção transmite calor por:",
+    "alternativas": {
+      "A": "Contato direto entre sólidos",
+      "B": "Movimento de gases ou líquidos aquecidos",
+      "C": "Reflexão da luz",
+      "D": "Atrito mecânico"
+    },
+    "resposta": "B",
+    "explicacao": "A convecção ocorre pelo deslocamento de fluidos aquecidos, como fumaça e ar quente.",
+    "categoria": "Combate a incêndio",
+    "nivel": "facil"
+  },
+  {
+    "id": 15,
+    "pergunta": "A irradiação transmite calor por:",
+    "alternativas": {
+      "A": "Ondas térmicas sem necessidade de contato direto",
+      "B": "Somente contato entre metais",
+      "C": "Mistura de líquidos",
+      "D": "Reação com água"
+    },
+    "resposta": "A",
+    "explicacao": "A irradiação ocorre por ondas de calor, mesmo sem contato físico.",
+    "categoria": "Combate a incêndio",
+    "nivel": "medio"
+  },
+  {
+    "id": 16,
+    "pergunta": "O extintor de água pressurizada é mais indicado para incêndios de classe:",
+    "alternativas": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "resposta": "A",
+    "explicacao": "Água é indicada para materiais sólidos comuns, como madeira, papel e tecido.",
+    "categoria": "Extintores",
+    "nivel": "facil"
+  },
+  {
+    "id": 17,
+    "pergunta": "Por que a água não deve ser usada em equipamento elétrico energizado?",
+    "alternativas": {
+      "A": "Porque evapora rápido",
+      "B": "Porque pode conduzir eletricidade e causar choque",
+      "C": "Porque não resfria",
+      "D": "Porque aumenta a pressão"
+    },
+    "resposta": "B",
+    "explicacao": "A água pode conduzir corrente elétrica, trazendo risco ao socorrista.",
+    "categoria": "Extintores",
+    "nivel": "facil"
+  },
+  {
+    "id": 18,
+    "pergunta": "O CO2 é indicado para equipamentos elétricos porque:",
+    "alternativas": {
+      "A": "É abrasivo",
+      "B": "Não deixa resíduos e não conduz eletricidade",
+      "C": "Aumenta o oxigênio",
+      "D": "É inflamável"
+    },
+    "resposta": "B",
+    "explicacao": "O CO2 é limpo e atua por abafamento, sem deixar resíduos.",
+    "categoria": "Extintores",
+    "nivel": "medio"
+  },
+  {
+    "id": 19,
+    "pergunta": "O pó químico seco age principalmente por:",
+    "alternativas": {
+      "A": "Resfriamento profundo",
+      "B": "Quebra da reação em cadeia e abafamento",
+      "C": "Aumento da combustão",
+      "D": "Ventilação do ambiente"
+    },
+    "resposta": "B",
+    "explicacao": "O PQS interrompe a reação em cadeia e contribui para o abafamento.",
+    "categoria": "Extintores",
+    "nivel": "medio"
+  },
+  {
+    "id": 20,
+    "pergunta": "Para incêndios em óleos e gorduras de cozinha, o agente mais adequado é:",
+    "alternativas": {
+      "A": "Água em jato compacto",
+      "B": "Extintor classe K",
+      "C": "CO2 sempre",
+      "D": "Areia molhada"
+    },
+    "resposta": "B",
+    "explicacao": "Classe K é específica para óleos e gorduras em cozinhas.",
+    "categoria": "Extintores",
+    "nivel": "medio"
+  },
+  {
+    "id": 21,
+    "pergunta": "Em incêndio envolvendo metal combustível, a escolha mais segura é:",
+    "alternativas": {
+      "A": "Água",
+      "B": "Espuma mecânica",
+      "C": "Pó especial classe D",
+      "D": "CO2 em grande quantidade"
+    },
+    "resposta": "C",
+    "explicacao": "Metais combustíveis exigem agente específico classe D.",
+    "categoria": "Extintores",
+    "nivel": "dificil"
+  },
+  {
+    "id": 22,
+    "pergunta": "Antes de usar um extintor, o bombeiro civil deve verificar principalmente:",
+    "alternativas": {
+      "A": "Cor da parede próxima",
+      "B": "Classe do fogo, segurança da cena e condições do equipamento",
+      "C": "Marca do fabricante apenas",
+      "D": "Se há público filmando"
+    },
+    "resposta": "B",
+    "explicacao": "O uso correto depende da classe do incêndio, segurança da cena e validade/pressão do extintor.",
+    "categoria": "Extintores",
+    "nivel": "medio"
+  },
+  {
+    "id": 23,
+    "pergunta": "A espuma mecânica é especialmente útil em líquidos inflamáveis porque:",
+    "alternativas": {
+      "A": "Forma uma camada que separa vapor inflamável do ar",
+      "B": "Aumenta a oxigenação",
+      "C": "Conduz eletricidade com segurança",
+      "D": "É indicada para metais combustíveis"
+    },
+    "resposta": "A",
+    "explicacao": "A espuma abafa e reduz a liberação de vapores inflamáveis.",
+    "categoria": "Extintores",
+    "nivel": "medio"
+  },
+  {
+    "id": 24,
+    "pergunta": "A sequência correta para operar muitos extintores portáteis é:",
+    "alternativas": {
+      "A": "Apontar, puxar pino, descarregar, correr",
+      "B": "Puxar o pino, apontar, acionar e varrer a base do fogo",
+      "C": "Agitar, deitar, abrir e jogar",
+      "D": "Molhar, pressionar, virar e recuar"
+    },
+    "resposta": "B",
+    "explicacao": "A aplicação deve ser feita direcionando o agente para a base das chamas.",
+    "categoria": "Extintores",
+    "nivel": "facil"
+  },
+  {
+    "id": 25,
+    "pergunta": "O manômetro do extintor indica principalmente:",
+    "alternativas": {
+      "A": "Temperatura do ambiente",
+      "B": "Pressão interna do equipamento",
+      "C": "Tipo de combustível",
+      "D": "Quantidade de fumaça"
+    },
+    "resposta": "B",
+    "explicacao": "O manômetro permite verificar se a pressão está dentro da faixa operacional.",
+    "categoria": "Extintores",
+    "nivel": "facil"
+  },
+  {
+    "id": 26,
+    "pergunta": "A mangueira de ataque é utilizada para:",
+    "alternativas": {
+      "A": "Conduzir água até o esguicho para combate",
+      "B": "Armazenar EPI",
+      "C": "Fazer sucção direta de combustível",
+      "D": "Medir pressão atmosférica"
+    },
+    "resposta": "A",
+    "explicacao": "A mangueira de ataque leva água da linha até o ponto de combate.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "facil"
+  },
+  {
+    "id": 27,
+    "pergunta": "O mangote é usado principalmente para:",
+    "alternativas": {
+      "A": "Sucção de água",
+      "B": "Proteção respiratória",
+      "C": "Combate com espuma",
+      "D": "Sinalização"
+    },
+    "resposta": "A",
+    "explicacao": "O mangote é rígido ou semirrígido e utilizado para sucção.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "medio"
+  },
+  {
+    "id": 28,
+    "pergunta": "O esguicho regulável permite:",
+    "alternativas": {
+      "A": "Apenas jato sólido",
+      "B": "Regular padrões de jato, como compacto e neblinado",
+      "C": "Somente sucção",
+      "D": "Medir gases tóxicos"
+    },
+    "resposta": "B",
+    "explicacao": "Esguichos reguláveis permitem alterar o padrão do jato conforme a necessidade.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "medio"
+  },
+  {
+    "id": 29,
+    "pergunta": "O jato neblinado é útil porque:",
+    "alternativas": {
+      "A": "Aumenta a área de contato da água e absorve mais calor",
+      "B": "Impede qualquer vapor",
+      "C": "Não molha o ambiente",
+      "D": "Só serve para classe D"
+    },
+    "resposta": "A",
+    "explicacao": "Ao fragmentar a água, aumenta a absorção de calor e ajuda no controle térmico.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "medio"
+  },
+  {
+    "id": 30,
+    "pergunta": "O hidrante de recalque é usado para:",
+    "alternativas": {
+      "A": "Abastecimento do sistema por viatura ou bomba externa",
+      "B": "Armazenar pó químico",
+      "C": "Ventilar ambiente",
+      "D": "Substituir extintor"
+    },
+    "resposta": "A",
+    "explicacao": "O hidrante de recalque permite alimentar a rede preventiva por fonte externa.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "medio"
+  },
+  {
+    "id": 31,
+    "pergunta": "A válvula de retenção tem a função de:",
+    "alternativas": {
+      "A": "Permitir fluxo em apenas um sentido",
+      "B": "Aumentar fumaça",
+      "C": "Diminuir o diâmetro da mangueira",
+      "D": "Aquecer a água"
+    },
+    "resposta": "A",
+    "explicacao": "Ela evita o retorno do fluxo no sistema hidráulico.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "medio"
+  },
+  {
+    "id": 32,
+    "pergunta": "O EPR/SCBA é utilizado para:",
+    "alternativas": {
+      "A": "Proteção respiratória em atmosferas perigosas",
+      "B": "Medir pressão arterial",
+      "C": "Cortar energia elétrica",
+      "D": "Substituir capacete"
+    },
+    "resposta": "A",
+    "explicacao": "O equipamento de proteção respiratória fornece ar respirável ao bombeiro.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "medio"
+  },
+  {
+    "id": 33,
+    "pergunta": "A roupa de aproximação deve proteger principalmente contra:",
+    "alternativas": {
+      "A": "Calor radiante e contato térmico limitado",
+      "B": "Afogamento",
+      "C": "Queda em altura",
+      "D": "Choque psicológico"
+    },
+    "resposta": "A",
+    "explicacao": "A roupa de aproximação reduz exposição térmica, mas não torna o usuário invulnerável.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "dificil"
+  },
+  {
+    "id": 34,
+    "pergunta": "Antes de montar uma linha de mangueira, é essencial observar:",
+    "alternativas": {
+      "A": "Somente a cor da mangueira",
+      "B": "Pressão, vazão, distância e risco da cena",
+      "C": "A marca do esguicho",
+      "D": "O horário do dia"
+    },
+    "resposta": "B",
+    "explicacao": "A eficiência da linha depende de pressão, vazão, distância e segurança operacional.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "dificil"
+  },
+  {
+    "id": 35,
+    "pergunta": "A perda de carga em uma linha de mangueira aumenta quando:",
+    "alternativas": {
+      "A": "A distância e o atrito aumentam",
+      "B": "A mangueira fica mais curta",
+      "C": "A água está parada",
+      "D": "Não há esguicho"
+    },
+    "resposta": "A",
+    "explicacao": "Quanto maior o comprimento e o atrito interno, maior a perda de carga.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "dificil"
+  },
+  {
+    "id": 36,
+    "pergunta": "A brigada de incêndio tem como finalidade principal:",
+    "alternativas": {
+      "A": "Substituir o Corpo de Bombeiros",
+      "B": "Atuar na prevenção, abandono e combate inicial a emergências",
+      "C": "Realizar apenas segurança patrimonial",
+      "D": "Executar manutenção elétrica geral"
+    },
+    "resposta": "B",
+    "explicacao": "A brigada atua preventivamente e no controle inicial até chegada de recursos especializados.",
+    "categoria": "Legislação",
+    "nivel": "medio"
+  },
+  {
+    "id": 37,
+    "pergunta": "Em uma emergência, o plano de abandono deve priorizar:",
+    "alternativas": {
+      "A": "Retirada segura e organizada das pessoas",
+      "B": "Salvamento de documentos",
+      "C": "Filmagem da ocorrência",
+      "D": "Fechamento de vendas"
+    },
+    "resposta": "A",
+    "explicacao": "A prioridade é preservar vidas, com evacuação segura e orientada.",
+    "categoria": "Legislação",
+    "nivel": "facil"
+  },
+  {
+    "id": 38,
+    "pergunta": "A sinalização de emergência serve para:",
+    "alternativas": {
+      "A": "Decoração do ambiente",
+      "B": "Orientar fuga, equipamentos e rotas de emergência",
+      "C": "Substituir treinamento",
+      "D": "Indicar apenas setores administrativos"
+    },
+    "resposta": "B",
+    "explicacao": "A sinalização orienta rotas, saídas e localização de equipamentos de emergência.",
+    "categoria": "Legislação",
+    "nivel": "facil"
+  },
+  {
+    "id": 39,
+    "pergunta": "As rotas de fuga devem permanecer:",
+    "alternativas": {
+      "A": "Obstruídas parcialmente",
+      "B": "Livres, sinalizadas e iluminadas",
+      "C": "Trancadas por segurança",
+      "D": "Usadas como depósito"
+    },
+    "resposta": "B",
+    "explicacao": "Rotas de fuga precisam estar livres e acessíveis para abandono rápido.",
+    "categoria": "Legislação",
+    "nivel": "facil"
+  },
+  {
+    "id": 40,
+    "pergunta": "A análise preliminar de risco busca:",
+    "alternativas": {
+      "A": "Identificar perigos e definir medidas de controle",
+      "B": "Criar riscos controlados",
+      "C": "Eliminar treinamentos",
+      "D": "Substituir equipamentos de segurança"
+    },
+    "resposta": "A",
+    "explicacao": "A APR ajuda a reconhecer perigos e reduzir probabilidade ou gravidade de acidentes.",
+    "categoria": "Legislação",
+    "nivel": "medio"
+  },
+  {
+    "id": 41,
+    "pergunta": "Um ponto de encontro em abandono deve ser:",
+    "alternativas": {
+      "A": "Dentro da área de risco",
+      "B": "Seguro, conhecido e afastado do perigo",
+      "C": "Na porta principal sempre",
+      "D": "Em local sem controle de presença"
+    },
+    "resposta": "B",
+    "explicacao": "O ponto de encontro deve permitir conferência das pessoas sem exposição ao risco.",
+    "categoria": "Legislação",
+    "nivel": "medio"
+  },
+  {
+    "id": 42,
+    "pergunta": "O treinamento periódico da brigada é importante porque:",
+    "alternativas": {
+      "A": "Evita qualquer emergência",
+      "B": "Mantém procedimentos vivos e reduz falhas durante ocorrência real",
+      "C": "Serve apenas para cumprir tabela",
+      "D": "Substitui equipamentos de combate"
+    },
+    "resposta": "B",
+    "explicacao": "Treino constante melhora resposta, comunicação e segurança da equipe.",
+    "categoria": "Legislação",
+    "nivel": "medio"
+  },
+  {
+    "id": 43,
+    "pergunta": "Em edificações, a iluminação de emergência tem papel de:",
+    "alternativas": {
+      "A": "Ajudar apenas na limpeza",
+      "B": "Permitir orientação durante falta de energia ou fumaça",
+      "C": "Aumentar o calor do ambiente",
+      "D": "Substituir extintores"
+    },
+    "resposta": "B",
+    "explicacao": "A iluminação auxilia a evacuação quando a iluminação normal falha.",
+    "categoria": "Legislação",
+    "nivel": "facil"
+  },
+  {
+    "id": 44,
+    "pergunta": "A inspeção de equipamentos de emergência deve verificar:",
+    "alternativas": {
+      "A": "Disponibilidade, acesso, conservação e validade quando aplicável",
+      "B": "Somente pintura do equipamento",
+      "C": "Apenas preço de compra",
+      "D": "Somente marca"
+    },
+    "resposta": "A",
+    "explicacao": "Equipamentos precisam estar acessíveis, íntegros e dentro das condições de uso.",
+    "categoria": "Legislação",
+    "nivel": "medio"
+  },
+  {
+    "id": 45,
+    "pergunta": "Em situação real, o brigadista deve atuar dentro:",
+    "alternativas": {
+      "A": "De qualquer risco, sem limite",
+      "B": "Do treinamento recebido e com segurança",
+      "C": "Do improviso total",
+      "D": "Da vontade da vítima"
+    },
+    "resposta": "B",
+    "explicacao": "A atuação deve respeitar capacitação, recursos disponíveis e segurança da cena.",
+    "categoria": "Legislação",
+    "nivel": "medio"
+  },
+  {
+    "id": 46,
+    "pergunta": "Na comunicação operacional, mensagens devem ser:",
+    "alternativas": {
+      "A": "Longas e emocionais",
+      "B": "Claras, curtas e objetivas",
+      "C": "Confusas para segurança",
+      "D": "Sempre informais"
+    },
+    "resposta": "B",
+    "explicacao": "Comunicação em emergência deve reduzir ruído e agilizar decisão.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "facil"
+  },
+  {
+    "id": 47,
+    "pergunta": "O uso de rádio em emergência exige principalmente:",
+    "alternativas": {
+      "A": "Disciplina de rede",
+      "B": "Conversas paralelas",
+      "C": "Gírias excessivas",
+      "D": "Música de fundo"
+    },
+    "resposta": "A",
+    "explicacao": "Disciplina evita congestionamento e perda de informações críticas.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "medio"
+  },
+  {
+    "id": 48,
+    "pergunta": "Ao chegar em uma ocorrência, a primeira informação a ser repassada deve incluir:",
+    "alternativas": {
+      "A": "Opinião pessoal",
+      "B": "Tipo de ocorrência, riscos visíveis e necessidade de apoio",
+      "C": "Nome de todos os curiosos",
+      "D": "Valor do prejuízo"
+    },
+    "resposta": "B",
+    "explicacao": "O reconhecimento inicial orienta a resposta e pedido de recursos.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "medio"
+  },
+  {
+    "id": 49,
+    "pergunta": "Em operação de emergência, comando único é importante para:",
+    "alternativas": {
+      "A": "Evitar ordens conflitantes",
+      "B": "Diminuir a responsabilidade",
+      "C": "Impedir comunicação",
+      "D": "Aumentar confusão"
+    },
+    "resposta": "A",
+    "explicacao": "Comando organizado evita duplicidade, risco e perda de controle operacional.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "medio"
+  },
+  {
+    "id": 50,
+    "pergunta": "Em um cenário com produto perigoso, a equipe deve inicialmente:",
+    "alternativas": {
+      "A": "Aproximar-se sem EPI",
+      "B": "Isolar, identificar riscos e acionar apoio especializado",
+      "C": "Tocar no produto para reconhecer",
+      "D": "Lavar tudo sem avaliação"
+    },
+    "resposta": "B",
+    "explicacao": "Produtos perigosos exigem isolamento e identificação antes de qualquer intervenção.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "dificil"
+  },
+  {
+    "id": 51,
+    "pergunta": "A ventilação tática mal executada pode:",
+    "alternativas": {
+      "A": "Aumentar a intensidade do incêndio",
+      "B": "Eliminar qualquer risco",
+      "C": "Substituir linha de ataque",
+      "D": "Apagar o fogo sozinha"
+    },
+    "resposta": "A",
+    "explicacao": "Entrada inadequada de ar pode alimentar o fogo e piorar as condições internas.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "dificil"
+  },
+  {
+    "id": 52,
+    "pergunta": "Em operação defensiva, a prioridade normalmente é:",
+    "alternativas": {
+      "A": "Entrar rapidamente no foco",
+      "B": "Proteger exposições e evitar propagação sem entrada arriscada",
+      "C": "Ignorar imóveis vizinhos",
+      "D": "Usar apenas extintores portáteis"
+    },
+    "resposta": "B",
+    "explicacao": "Operação defensiva é adotada quando o risco de entrada é elevado.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "dificil"
+  },
+  {
+    "id": 53,
+    "pergunta": "Uma comunicação eficiente durante abandono deve orientar:",
+    "alternativas": {
+      "A": "Pânico controlado",
+      "B": "Rotas, calma, ponto de encontro e prioridade à vida",
+      "C": "Corrida até veículos",
+      "D": "Retorno para buscar objetos"
+    },
+    "resposta": "B",
+    "explicacao": "Orientação clara evita tumulto e melhora fluxo de evacuação.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "medio"
+  },
+  {
+    "id": 54,
+    "pergunta": "Em ocorrência com múltiplas vítimas, a triagem serve para:",
+    "alternativas": {
+      "A": "Atender primeiro quem grita mais",
+      "B": "Priorizar atendimento conforme gravidade e chance de sobrevivência",
+      "C": "Evitar atendimento",
+      "D": "Escolher vítimas conhecidas"
+    },
+    "resposta": "B",
+    "explicacao": "A triagem organiza recursos limitados conforme prioridade clínica.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "dificil"
+  },
+  {
+    "id": 55,
+    "pergunta": "Ao comunicar uma emergência pelo telefone, deve-se informar:",
+    "alternativas": {
+      "A": "Local, tipo de emergência, vítimas, riscos e contato",
+      "B": "Apenas o nome da empresa",
+      "C": "Somente o número de curiosos",
+      "D": "Apenas opinião sobre a causa"
+    },
+    "resposta": "A",
+    "explicacao": "Informações objetivas permitem envio adequado de recursos.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "facil"
+  },
+  {
+    "id": 56,
+    "pergunta": "No APH, antes de tocar na vítima, a primeira conduta é:",
+    "alternativas": {
+      "A": "Iniciar RCP imediatamente em todos os casos",
+      "B": "Avaliar a segurança da cena",
+      "C": "Oferecer água",
+      "D": "Remover a vítima sem análise"
+    },
+    "resposta": "B",
+    "explicacao": "A segurança da cena protege socorrista, vítima e terceiros.",
+    "categoria": "APH",
+    "nivel": "facil"
+  },
+  {
+    "id": 57,
+    "pergunta": "Na avaliação primária, o método ABCDE busca:",
+    "alternativas": {
+      "A": "Identificar e tratar ameaças imediatas à vida",
+      "B": "Fazer diagnóstico hospitalar completo",
+      "C": "Preencher relatório primeiro",
+      "D": "Evitar contato com a vítima"
+    },
+    "resposta": "A",
+    "explicacao": "ABCDE prioriza via aérea, respiração, circulação, estado neurológico e exposição.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 58,
+    "pergunta": "Em vítima inconsciente e respirando, a conduta adequada, se não houver suspeita forte de trauma, é:",
+    "alternativas": {
+      "A": "Posição lateral de segurança",
+      "B": "Sentar a vítima",
+      "C": "Dar líquido",
+      "D": "Forçar caminhada"
+    },
+    "resposta": "A",
+    "explicacao": "A posição lateral ajuda a manter via aérea e reduzir risco de aspiração.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 59,
+    "pergunta": "Em parada cardiorrespiratória no adulto, a relação compressão/ventilação para socorrista treinado é:",
+    "alternativas": {
+      "A": "15:2",
+      "B": "30:2",
+      "C": "5:1",
+      "D": "10:10"
+    },
+    "resposta": "B",
+    "explicacao": "A proporção padrão é 30 compressões para 2 ventilações.",
+    "categoria": "APH",
+    "nivel": "facil"
+  },
+  {
+    "id": 60,
+    "pergunta": "A frequência recomendada de compressões torácicas em adulto é:",
+    "alternativas": {
+      "A": "60 a 80 por minuto",
+      "B": "80 a 90 por minuto",
+      "C": "100 a 120 por minuto",
+      "D": "Mais de 160 por minuto"
+    },
+    "resposta": "C",
+    "explicacao": "Compressões eficazes devem manter frequência de 100 a 120 por minuto.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 61,
+    "pergunta": "Em hemorragia externa grave, a primeira medida geralmente indicada é:",
+    "alternativas": {
+      "A": "Compressão direta no ferimento",
+      "B": "Lavar por 30 minutos",
+      "C": "Aplicar pomada",
+      "D": "Fazer massagem"
+    },
+    "resposta": "A",
+    "explicacao": "A compressão direta é medida inicial para controlar sangramento externo grave.",
+    "categoria": "APH",
+    "nivel": "facil"
+  },
+  {
+    "id": 62,
+    "pergunta": "O torniquete pode ser considerado quando:",
+    "alternativas": {
+      "A": "Qualquer arranhão sangra",
+      "B": "Hemorragia grave em membro não controlada por medidas iniciais",
+      "C": "Dor de cabeça",
+      "D": "Fratura fechada sem sangramento"
+    },
+    "resposta": "B",
+    "explicacao": "Torniquete é recurso para hemorragia grave em extremidades, quando necessário.",
+    "categoria": "APH",
+    "nivel": "dificil"
+  },
+  {
+    "id": 63,
+    "pergunta": "Em suspeita de trauma cervical, deve-se priorizar:",
+    "alternativas": {
+      "A": "Movimentação livre da vítima",
+      "B": "Imobilização manual e controle da coluna cervical",
+      "C": "Sentar a vítima para respirar melhor sempre",
+      "D": "Retirar capacete sem técnica"
+    },
+    "resposta": "B",
+    "explicacao": "A proteção da coluna cervical evita agravamento de lesões neurológicas.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 64,
+    "pergunta": "Sinais de choque podem incluir:",
+    "alternativas": {
+      "A": "Pele fria e úmida, pulso rápido e palidez",
+      "B": "Pele quente, calma absoluta e pulso lento sempre",
+      "C": "Apenas dor local",
+      "D": "Somente febre alta"
+    },
+    "resposta": "A",
+    "explicacao": "Choque frequentemente causa pele fria/úmida, palidez, taquicardia e alteração do nível de consciência.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 65,
+    "pergunta": "Em uma convulsão, a conduta correta é:",
+    "alternativas": {
+      "A": "Colocar objeto na boca",
+      "B": "Conter braços e pernas com força",
+      "C": "Proteger a cabeça e afastar objetos perigosos",
+      "D": "Dar água durante a crise"
+    },
+    "resposta": "C",
+    "explicacao": "Deve-se proteger a vítima sem tentar conter a crise ou colocar objetos na boca.",
+    "categoria": "APH",
+    "nivel": "facil"
+  },
+  {
+    "id": 66,
+    "pergunta": "Em queimadura térmica recente, a conduta inicial segura é:",
+    "alternativas": {
+      "A": "Resfriar com água corrente em temperatura ambiente",
+      "B": "Passar manteiga",
+      "C": "Estourar bolhas",
+      "D": "Aplicar gelo diretamente por longo período"
+    },
+    "resposta": "A",
+    "explicacao": "Resfriamento com água corrente ajuda a reduzir dano térmico inicial.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 67,
+    "pergunta": "Em queimadura química, deve-se inicialmente:",
+    "alternativas": {
+      "A": "Neutralizar com outro produto químico sempre",
+      "B": "Remover contaminação e irrigar com água abundante quando indicado",
+      "C": "Cobrir sem lavar em todos os casos",
+      "D": "Aplicar pomada caseira"
+    },
+    "resposta": "B",
+    "explicacao": "A descontaminação e irrigação reduzem a exposição ao agente químico.",
+    "categoria": "APH",
+    "nivel": "dificil"
+  },
+  {
+    "id": 68,
+    "pergunta": "Em engasgo grave em adulto consciente, com incapacidade de falar ou tossir, pode-se aplicar:",
+    "alternativas": {
+      "A": "Manobra de Heimlich/ compressões abdominais",
+      "B": "RCP completa imediatamente",
+      "C": "Água com açúcar",
+      "D": "Tapas leves no rosto"
+    },
+    "resposta": "A",
+    "explicacao": "Obstrução grave de vias aéreas em adulto consciente pode exigir compressões abdominais.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 69,
+    "pergunta": "Em afogamento, após retirada segura da água, deve-se:",
+    "alternativas": {
+      "A": "Avaliar responsividade, respiração e acionar ajuda",
+      "B": "Virar a vítima de cabeça para baixo",
+      "C": "Esperar secar naturalmente",
+      "D": "Dar comida"
+    },
+    "resposta": "A",
+    "explicacao": "A avaliação inicial determina necessidade de ventilação, RCP e suporte avançado.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 70,
+    "pergunta": "Em dor torácica suspeita de infarto, a conduta inicial adequada é:",
+    "alternativas": {
+      "A": "Manter repouso, acionar emergência e monitorar",
+      "B": "Mandar correr para testar resistência",
+      "C": "Oferecer bebida alcoólica",
+      "D": "Massagear o peito com força"
+    },
+    "resposta": "A",
+    "explicacao": "Repouso e acionamento de suporte são essenciais em suspeita de síndrome coronariana.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 71,
+    "pergunta": "O DEA deve ser utilizado quando:",
+    "alternativas": {
+      "A": "A vítima está consciente e conversando",
+      "B": "Há suspeita de parada cardiorrespiratória",
+      "C": "Existe apenas corte superficial",
+      "D": "A vítima está com febre"
+    },
+    "resposta": "B",
+    "explicacao": "O DEA analisa ritmo cardíaco em situação de PCR e orienta choque quando indicado.",
+    "categoria": "APH",
+    "nivel": "facil"
+  },
+  {
+    "id": 72,
+    "pergunta": "Durante o uso do DEA, no momento da análise ou choque, todos devem:",
+    "alternativas": {
+      "A": "Tocar na vítima para ajudar",
+      "B": "Afastar-se da vítima",
+      "C": "Molhar o tórax",
+      "D": "Retirar as pás"
+    },
+    "resposta": "B",
+    "explicacao": "Ninguém deve tocar na vítima durante análise ou choque para evitar interferência e risco.",
+    "categoria": "APH",
+    "nivel": "facil"
+  },
+  {
+    "id": 73,
+    "pergunta": "A cianose pode indicar:",
+    "alternativas": {
+      "A": "Boa oxigenação",
+      "B": "Possível falta de oxigenação",
+      "C": "Fratura simples",
+      "D": "Hidratação adequada"
+    },
+    "resposta": "B",
+    "explicacao": "Cianose é coloração azulada associada a baixa oxigenação.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 74,
+    "pergunta": "Em trauma com objeto empalado, a conduta correta é:",
+    "alternativas": {
+      "A": "Retirar imediatamente o objeto",
+      "B": "Estabilizar o objeto e controlar sangramento ao redor",
+      "C": "Empurrar o objeto para dentro",
+      "D": "Cortar a pele ao redor"
+    },
+    "resposta": "B",
+    "explicacao": "Objetos empalados não devem ser removidos no APH, salvo situações muito específicas por equipe avançada.",
+    "categoria": "APH",
+    "nivel": "dificil"
+  },
+  {
+    "id": 75,
+    "pergunta": "Em fratura exposta, deve-se:",
+    "alternativas": {
+      "A": "Recolocar o osso para dentro",
+      "B": "Cobrir com curativo limpo, controlar sangramento e imobilizar",
+      "C": "Massagear o local",
+      "D": "Forçar movimento para testar dor"
+    },
+    "resposta": "B",
+    "explicacao": "A prioridade é proteção do ferimento, controle de hemorragia e imobilização.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 76,
+    "pergunta": "Na letra A do ABCDE, avalia-se principalmente:",
+    "alternativas": {
+      "A": "Via aérea com proteção cervical quando trauma",
+      "B": "Pressão arterial definitiva",
+      "C": "Temperatura ambiente",
+      "D": "Apenas glicemia"
+    },
+    "resposta": "A",
+    "explicacao": "A etapa A trata de via aérea e proteção da coluna cervical em trauma.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 77,
+    "pergunta": "Na letra B do ABCDE, o foco é:",
+    "alternativas": {
+      "A": "Respiração e ventilação",
+      "B": "Circulação periférica somente",
+      "C": "Nível de consciência",
+      "D": "Exposição total sem proteção"
+    },
+    "resposta": "A",
+    "explicacao": "B corresponde à respiração/ventilação e identificação de dificuldades respiratórias.",
+    "categoria": "APH",
+    "nivel": "facil"
+  },
+  {
+    "id": 78,
+    "pergunta": "Na letra C do ABCDE, uma prioridade é:",
+    "alternativas": {
+      "A": "Controle de hemorragias importantes",
+      "B": "Avaliar somente pupilas",
+      "C": "Dar alimentação",
+      "D": "Remover roupas sem necessidade"
+    },
+    "resposta": "A",
+    "explicacao": "C envolve circulação e controle de sangramentos que ameaçam a vida.",
+    "categoria": "APH",
+    "nivel": "medio"
+  },
+  {
+    "id": 79,
+    "pergunta": "Em intoxicação por fumaça, um risco importante é:",
+    "alternativas": {
+      "A": "Apenas sujeira no rosto",
+      "B": "Lesão de vias aéreas e gases tóxicos como monóxido de carbono",
+      "C": "Somente dor muscular",
+      "D": "Excesso de oxigênio no sangue"
+    },
+    "resposta": "B",
+    "explicacao": "Fumaça pode causar hipóxia, intoxicação e lesão térmica/química das vias aéreas.",
+    "categoria": "APH",
+    "nivel": "dificil"
+  },
+  {
+    "id": 80,
+    "pergunta": "Em vítima politraumatizada, a movimentação deve ser:",
+    "alternativas": {
+      "A": "Rápida e sem coordenação",
+      "B": "Mínima, coordenada e com estabilização",
+      "C": "Feita por curiosos",
+      "D": "Apenas pelos braços"
+    },
+    "resposta": "B",
+    "explicacao": "Movimentação inadequada pode agravar lesões, especialmente coluna e hemorragias.",
+    "categoria": "APH",
+    "nivel": "dificil"
+  },
+  {
+    "id": 81,
+    "pergunta": "Em um compartimento com fumaça escura, calor intenso e pouca visibilidade, a abertura brusca de portas pode:",
+    "alternativas": {
+      "A": "Reduzir todos os riscos imediatamente",
+      "B": "Introduzir oxigênio e intensificar o incêndio",
+      "C": "Eliminar gases combustíveis sempre",
+      "D": "Apagar o fogo pela ventilação"
+    },
+    "resposta": "B",
+    "explicacao": "A ventilação sem controle pode alimentar a combustão e piorar a ocorrência.",
+    "categoria": "Combate a incêndio",
+    "nivel": "dificil"
+  },
+  {
+    "id": 82,
+    "pergunta": "O ponto de fulgor é:",
+    "alternativas": {
+      "A": "Temperatura em que o líquido libera vapores inflamáveis suficientes para ignição momentânea",
+      "B": "Temperatura de congelamento",
+      "C": "Pressão máxima da mangueira",
+      "D": "Tempo de evacuação"
+    },
+    "resposta": "A",
+    "explicacao": "O ponto de fulgor indica liberação de vapores inflamáveis capazes de ignição.",
+    "categoria": "Combate a incêndio",
+    "nivel": "medio"
+  },
+  {
+    "id": 83,
+    "pergunta": "O hidrante interno deve estar:",
+    "alternativas": {
+      "A": "Obstruído para evitar uso indevido",
+      "B": "Sinalizado, acessível e em condições de operação",
+      "C": "Trancado sem chave disponível",
+      "D": "Sem mangueira para conservação"
+    },
+    "resposta": "B",
+    "explicacao": "Equipamento de emergência precisa estar acessível e operacional.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "medio"
+  },
+  {
+    "id": 84,
+    "pergunta": "Ao combater princípio de incêndio com extintor, o operador deve manter:",
+    "alternativas": {
+      "A": "Rota de fuga às costas ou lateral segura",
+      "B": "As costas voltadas para o fogo sempre",
+      "C": "Porta trancada atrás de si",
+      "D": "Aproximação sem avaliar vento"
+    },
+    "resposta": "A",
+    "explicacao": "Manter rota de fuga preserva a segurança do operador.",
+    "categoria": "Extintores",
+    "nivel": "medio"
+  },
+  {
+    "id": 85,
+    "pergunta": "Em suspeita de AVC, o reconhecimento rápido é importante porque:",
+    "alternativas": {
+      "A": "O tempo influencia o tratamento e o prognóstico",
+      "B": "Nunca precisa de hospital",
+      "C": "Sempre se resolve sozinho",
+      "D": "Deve-se esperar dormir"
+    },
+    "resposta": "A",
+    "explicacao": "Sinais neurológicos súbitos exigem acionamento rápido de emergência.",
+    "categoria": "APH",
+    "nivel": "dificil"
+  },
+  {
+    "id": 86,
+    "pergunta": "O isolamento de área em emergência serve para:",
+    "alternativas": {
+      "A": "Afastar curiosos e reduzir exposição a riscos",
+      "B": "Aproximar familiares da zona quente",
+      "C": "Facilitar filmagens",
+      "D": "Permitir trânsito livre"
+    },
+    "resposta": "A",
+    "explicacao": "O isolamento controla acesso e protege pessoas não envolvidas.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "medio"
+  },
+  {
+    "id": 87,
+    "pergunta": "A brigada deve conhecer os riscos específicos do local porque:",
+    "alternativas": {
+      "A": "Cada ambiente possui perigos e procedimentos próprios",
+      "B": "Todo local é igual",
+      "C": "Treinamento não depende do ambiente",
+      "D": "Evita necessidade de comunicação"
+    },
+    "resposta": "A",
+    "explicacao": "Riscos variam conforme atividade, layout, produtos e população.",
+    "categoria": "Legislação",
+    "nivel": "medio"
+  },
+  {
+    "id": 88,
+    "pergunta": "Em um compartimento com fumaça escura, calor intenso e pouca visibilidade, a abertura brusca de portas pode:",
+    "alternativas": {
+      "A": "Reduzir todos os riscos imediatamente",
+      "B": "Introduzir oxigênio e intensificar o incêndio",
+      "C": "Eliminar gases combustíveis sempre",
+      "D": "Apagar o fogo pela ventilação"
+    },
+    "resposta": "B",
+    "explicacao": "A ventilação sem controle pode alimentar a combustão e piorar a ocorrência.",
+    "categoria": "Combate a incêndio",
+    "nivel": "dificil"
+  },
+  {
+    "id": 89,
+    "pergunta": "O ponto de fulgor é:",
+    "alternativas": {
+      "A": "Temperatura em que o líquido libera vapores inflamáveis suficientes para ignição momentânea",
+      "B": "Temperatura de congelamento",
+      "C": "Pressão máxima da mangueira",
+      "D": "Tempo de evacuação"
+    },
+    "resposta": "A",
+    "explicacao": "O ponto de fulgor indica liberação de vapores inflamáveis capazes de ignição.",
+    "categoria": "Combate a incêndio",
+    "nivel": "medio"
+  },
+  {
+    "id": 90,
+    "pergunta": "O hidrante interno deve estar:",
+    "alternativas": {
+      "A": "Obstruído para evitar uso indevido",
+      "B": "Sinalizado, acessível e em condições de operação",
+      "C": "Trancado sem chave disponível",
+      "D": "Sem mangueira para conservação"
+    },
+    "resposta": "B",
+    "explicacao": "Equipamento de emergência precisa estar acessível e operacional.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "medio"
+  },
+  {
+    "id": 91,
+    "pergunta": "Ao combater princípio de incêndio com extintor, o operador deve manter:",
+    "alternativas": {
+      "A": "Rota de fuga às costas ou lateral segura",
+      "B": "As costas voltadas para o fogo sempre",
+      "C": "Porta trancada atrás de si",
+      "D": "Aproximação sem avaliar vento"
+    },
+    "resposta": "A",
+    "explicacao": "Manter rota de fuga preserva a segurança do operador.",
+    "categoria": "Extintores",
+    "nivel": "medio"
+  },
+  {
+    "id": 92,
+    "pergunta": "Em suspeita de AVC, o reconhecimento rápido é importante porque:",
+    "alternativas": {
+      "A": "O tempo influencia o tratamento e o prognóstico",
+      "B": "Nunca precisa de hospital",
+      "C": "Sempre se resolve sozinho",
+      "D": "Deve-se esperar dormir"
+    },
+    "resposta": "A",
+    "explicacao": "Sinais neurológicos súbitos exigem acionamento rápido de emergência.",
+    "categoria": "APH",
+    "nivel": "dificil"
+  },
+  {
+    "id": 93,
+    "pergunta": "O isolamento de área em emergência serve para:",
+    "alternativas": {
+      "A": "Afastar curiosos e reduzir exposição a riscos",
+      "B": "Aproximar familiares da zona quente",
+      "C": "Facilitar filmagens",
+      "D": "Permitir trânsito livre"
+    },
+    "resposta": "A",
+    "explicacao": "O isolamento controla acesso e protege pessoas não envolvidas.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "medio"
+  },
+  {
+    "id": 94,
+    "pergunta": "A brigada deve conhecer os riscos específicos do local porque:",
+    "alternativas": {
+      "A": "Cada ambiente possui perigos e procedimentos próprios",
+      "B": "Todo local é igual",
+      "C": "Treinamento não depende do ambiente",
+      "D": "Evita necessidade de comunicação"
+    },
+    "resposta": "A",
+    "explicacao": "Riscos variam conforme atividade, layout, produtos e população.",
+    "categoria": "Legislação",
+    "nivel": "medio"
+  },
+  {
+    "id": 95,
+    "pergunta": "Em um compartimento com fumaça escura, calor intenso e pouca visibilidade, a abertura brusca de portas pode:",
+    "alternativas": {
+      "A": "Reduzir todos os riscos imediatamente",
+      "B": "Introduzir oxigênio e intensificar o incêndio",
+      "C": "Eliminar gases combustíveis sempre",
+      "D": "Apagar o fogo pela ventilação"
+    },
+    "resposta": "B",
+    "explicacao": "A ventilação sem controle pode alimentar a combustão e piorar a ocorrência.",
+    "categoria": "Combate a incêndio",
+    "nivel": "dificil"
+  },
+  {
+    "id": 96,
+    "pergunta": "O ponto de fulgor é:",
+    "alternativas": {
+      "A": "Temperatura em que o líquido libera vapores inflamáveis suficientes para ignição momentânea",
+      "B": "Temperatura de congelamento",
+      "C": "Pressão máxima da mangueira",
+      "D": "Tempo de evacuação"
+    },
+    "resposta": "A",
+    "explicacao": "O ponto de fulgor indica liberação de vapores inflamáveis capazes de ignição.",
+    "categoria": "Combate a incêndio",
+    "nivel": "medio"
+  },
+  {
+    "id": 97,
+    "pergunta": "O hidrante interno deve estar:",
+    "alternativas": {
+      "A": "Obstruído para evitar uso indevido",
+      "B": "Sinalizado, acessível e em condições de operação",
+      "C": "Trancado sem chave disponível",
+      "D": "Sem mangueira para conservação"
+    },
+    "resposta": "B",
+    "explicacao": "Equipamento de emergência precisa estar acessível e operacional.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "medio"
+  },
+  {
+    "id": 98,
+    "pergunta": "Ao combater princípio de incêndio com extintor, o operador deve manter:",
+    "alternativas": {
+      "A": "Rota de fuga às costas ou lateral segura",
+      "B": "As costas voltadas para o fogo sempre",
+      "C": "Porta trancada atrás de si",
+      "D": "Aproximação sem avaliar vento"
+    },
+    "resposta": "A",
+    "explicacao": "Manter rota de fuga preserva a segurança do operador.",
+    "categoria": "Extintores",
+    "nivel": "medio"
+  },
+  {
+    "id": 99,
+    "pergunta": "Em suspeita de AVC, o reconhecimento rápido é importante porque:",
+    "alternativas": {
+      "A": "O tempo influencia o tratamento e o prognóstico",
+      "B": "Nunca precisa de hospital",
+      "C": "Sempre se resolve sozinho",
+      "D": "Deve-se esperar dormir"
+    },
+    "resposta": "A",
+    "explicacao": "Sinais neurológicos súbitos exigem acionamento rápido de emergência.",
+    "categoria": "APH",
+    "nivel": "dificil"
+  },
+  {
+    "id": 100,
+    "pergunta": "O isolamento de área em emergência serve para:",
+    "alternativas": {
+      "A": "Afastar curiosos e reduzir exposição a riscos",
+      "B": "Aproximar familiares da zona quente",
+      "C": "Facilitar filmagens",
+      "D": "Permitir trânsito livre"
+    },
+    "resposta": "A",
+    "explicacao": "O isolamento controla acesso e protege pessoas não envolvidas.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "medio"
+  },
+  {
+    "id": 101,
+    "pergunta": "A brigada deve conhecer os riscos específicos do local porque:",
+    "alternativas": {
+      "A": "Cada ambiente possui perigos e procedimentos próprios",
+      "B": "Todo local é igual",
+      "C": "Treinamento não depende do ambiente",
+      "D": "Evita necessidade de comunicação"
+    },
+    "resposta": "A",
+    "explicacao": "Riscos variam conforme atividade, layout, produtos e população.",
+    "categoria": "Legislação",
+    "nivel": "medio"
+  },
+  {
+    "id": 102,
+    "pergunta": "Em um compartimento com fumaça escura, calor intenso e pouca visibilidade, a abertura brusca de portas pode:",
+    "alternativas": {
+      "A": "Reduzir todos os riscos imediatamente",
+      "B": "Introduzir oxigênio e intensificar o incêndio",
+      "C": "Eliminar gases combustíveis sempre",
+      "D": "Apagar o fogo pela ventilação"
+    },
+    "resposta": "B",
+    "explicacao": "A ventilação sem controle pode alimentar a combustão e piorar a ocorrência.",
+    "categoria": "Combate a incêndio",
+    "nivel": "dificil"
+  },
+  {
+    "id": 103,
+    "pergunta": "O ponto de fulgor é:",
+    "alternativas": {
+      "A": "Temperatura em que o líquido libera vapores inflamáveis suficientes para ignição momentânea",
+      "B": "Temperatura de congelamento",
+      "C": "Pressão máxima da mangueira",
+      "D": "Tempo de evacuação"
+    },
+    "resposta": "A",
+    "explicacao": "O ponto de fulgor indica liberação de vapores inflamáveis capazes de ignição.",
+    "categoria": "Combate a incêndio",
+    "nivel": "medio"
+  },
+  {
+    "id": 104,
+    "pergunta": "O hidrante interno deve estar:",
+    "alternativas": {
+      "A": "Obstruído para evitar uso indevido",
+      "B": "Sinalizado, acessível e em condições de operação",
+      "C": "Trancado sem chave disponível",
+      "D": "Sem mangueira para conservação"
+    },
+    "resposta": "B",
+    "explicacao": "Equipamento de emergência precisa estar acessível e operacional.",
+    "categoria": "Equipamentos/Hidráulica",
+    "nivel": "medio"
+  },
+  {
+    "id": 105,
+    "pergunta": "Ao combater princípio de incêndio com extintor, o operador deve manter:",
+    "alternativas": {
+      "A": "Rota de fuga às costas ou lateral segura",
+      "B": "As costas voltadas para o fogo sempre",
+      "C": "Porta trancada atrás de si",
+      "D": "Aproximação sem avaliar vento"
+    },
+    "resposta": "A",
+    "explicacao": "Manter rota de fuga preserva a segurança do operador.",
+    "categoria": "Extintores",
+    "nivel": "medio"
+  },
+  {
+    "id": 106,
+    "pergunta": "Em suspeita de AVC, o reconhecimento rápido é importante porque:",
+    "alternativas": {
+      "A": "O tempo influencia o tratamento e o prognóstico",
+      "B": "Nunca precisa de hospital",
+      "C": "Sempre se resolve sozinho",
+      "D": "Deve-se esperar dormir"
+    },
+    "resposta": "A",
+    "explicacao": "Sinais neurológicos súbitos exigem acionamento rápido de emergência.",
+    "categoria": "APH",
+    "nivel": "dificil"
+  },
+  {
+    "id": 107,
+    "pergunta": "O isolamento de área em emergência serve para:",
+    "alternativas": {
+      "A": "Afastar curiosos e reduzir exposição a riscos",
+      "B": "Aproximar familiares da zona quente",
+      "C": "Facilitar filmagens",
+      "D": "Permitir trânsito livre"
+    },
+    "resposta": "A",
+    "explicacao": "O isolamento controla acesso e protege pessoas não envolvidas.",
+    "categoria": "Comunicação/Operações",
+    "nivel": "medio"
+  },
+  {
+    "id": 108,
+    "pergunta": "A brigada deve conhecer os riscos específicos do local porque:",
+    "alternativas": {
+      "A": "Cada ambiente possui perigos e procedimentos próprios",
+      "B": "Todo local é igual",
+      "C": "Treinamento não depende do ambiente",
+      "D": "Evita necessidade de comunicação"
+    },
+    "resposta": "A",
+    "explicacao": "Riscos variam conforme atividade, layout, produtos e população.",
+    "categoria": "Legislação",
+    "nivel": "medio"
+  },
+  {
+    "id": 109,
+    "pergunta": "Em um compartimento com fumaça escura, calor intenso e pouca visibilidade, a abertura brusca de portas pode:",
+    "alternativas": {
+      "A": "Reduzir todos os riscos imediatamente",
+      "B": "Introduzir oxigênio e intensificar o incêndio",
+      "C": "Eliminar gases combustíveis sempre",
+      "D": "Apagar o fogo pela ventilação"
+    },
+    "resposta": "B",
+    "explicacao": "A ventilação sem controle pode alimentar a combustão e piorar a ocorrência.",
+    "categoria": "Combate a incêndio",
+    "nivel": "dificil"
+  },
+  {
+    "id": 110,
+    "pergunta": "O ponto de fulgor é:",
+    "alternativas": {
+      "A": "Temperatura em que o líquido libera vapores inflamáveis suficientes para ignição momentânea",
+      "B": "Temperatura de congelamento",
+      "C": "Pressão máxima da mangueira",
+      "D": "Tempo de evacuação"
+    },
+    "resposta": "A",
+    "explicacao": "O ponto de fulgor indica liberação de vapores inflamáveis capazes de ignição.",
+    "categoria": "Combate a incêndio",
+    "nivel": "medio"
+  }
+]

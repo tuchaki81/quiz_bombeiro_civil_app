@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz Bombeiro Civil</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>🚒 Quiz Bombeiro Civil</h1>
+      <p>Estudo profissional com simulado, revisão e desempenho</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="screen active">
+      <div class="hero">
+        <h2>Prepare-se como um profissional</h2>
+        <p>Treine por matéria, faça simulados e revise seus erros.</p>
+      </div>
+      <div class="grid">
+        <button onclick="showStudy()">📚 Modo Estudo</button>
+        <button onclick="startSimulado()">📝 Simulado</button>
+        <button onclick="showPerformance()">📊 Desempenho</button>
+        <button onclick="showReview()">🔁 Revisar Erros</button>
+      </div>
+    </section>
+
+    <section id="study" class="screen">
+      <button class="back" onclick="goHome()">← Voltar</button>
+      <h2>Escolha uma matéria</h2>
+      <div id="categoryList" class="grid"></div>
+    </section>
+
+    <section id="quiz" class="screen">
+      <button class="back" onclick="goHome()">← Encerrar</button>
+      <div class="quiz-top">
+        <span id="quizMeta"></span>
+        <span id="scoreMeta"></span>
+      </div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <h2 id="questionText"></h2>
+      <div id="answers"></div>
+      <div id="feedback"></div>
+      <button id="nextBtn" onclick="nextQuestion()" disabled>Próxima</button>
+    </section>
+
+    <section id="result" class="screen">
+      <h2>Resultado</h2>
+      <div id="resultBox" class="card"></div>
+      <button onclick="showReview()">Revisar erros</button>
+      <button onclick="goHome()">Início</button>
+    </section>
+
+    <section id="performance" class="screen">
+      <button class="back" onclick="goHome()">← Voltar</button>
+      <h2>Desempenho</h2>
+      <div id="performanceBox"></div>
+    </section>
+
+    <section id="review" class="screen">
+      <button class="back" onclick="goHome()">← Voltar</button>
+      <h2>Revisão de erros</h2>
+      <div id="reviewBox"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
